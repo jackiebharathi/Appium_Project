@@ -1,0 +1,17 @@
+{
+  "name": "jetsnack-appium-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx wdio run config/wdio.config.js",
+    "test:high": "npx wdio run config/wdio.high.config.js",
+    "test:medium": "npx wdio run config/wdio.medium.config.js",
+    "test:low": "npx wdio run config/wdio.low.config.js"
+  },
+  "devDependencies": {
+    "@wdio/cli": "^9.0.0",
+    "@wdio/local-runner": "^9.0.0",
+    "@wdio/mocha-framework": "^9.0.0",
+    "@wdio/spec-reporter": "^9.0.0",
+    "webdriverio": "^9.0.0"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "*",
+      "PowerShell(node \"C:\\\\Users\\\\user\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\appium-mcp\\\\dist\\\\index.js\" 2>&1)",
+      "Read(//c/Users/user/AppData/Roaming/npm/node_modules/appium-mcp/dist/**)",
+      "Read(//c/Users/user/AppData/Roaming/npm/node_modules/appium-mcp/**)",
+      "Read(//c/Users/user/AppData/Roaming/npm/node_modules/**)",
+      "Read(//c/Users/user/**)",
+      "Bash(npm show *)",
+      "Bash(npx wdio *)",
+      "Bash(adb shell *)",
+      "Bash(adb pull *)",
+      "Bash(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml)",
+      "Bash(adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_cart_debug.xml\")",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml)",
+      "PowerShell(adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_cart_debug.xml\")",
+      "PowerShell(adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_fresh.xml\")",
+      "PowerShell(adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_home_scroll.xml\")",
+      "PowerShell($content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_home_scroll.xml\" -Raw; $matches = [regex]::Matches\\($content, 'text=\"\\([^\"]+\\)\"'\\); $matches | ForEach-Object { $_.Groups[1].Value } | Where-Object { $_.Length -gt 0 } | Select-Object -Unique)",
+      "PowerShell(adb -s P2229F002298 shell input keyevent KEYCODE_HOME)",
+      "PowerShell(adb -s P2229F002298 shell monkey -p com.example.jetsnack -c android.intent.category.LAUNCHER 1)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_now.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_now.xml\" -Raw; $ms = [regex]::Matches\\($content, 'text=\"\\([^\"]{2,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique | Select-Object -First 30)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_now2.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_now2.xml\" -Raw; $ms = [regex]::Matches\\($content, 'text=\"\\([^\"]{2,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique | Select-Object -First 30)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_nav.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_nav.xml\" -Raw; $ms = [regex]::Matches\\($content, 'content-desc=\"\\([^\"]{2,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique | Select-Object -First 20)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_filter.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_filter.xml\" -Raw; $ms = [regex]::Matches\\($content, 'content-desc=\"\\([^\"]{1,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_f2.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_f2.xml\" -Raw; $ms = [regex]::Matches\\($content, 'content-desc=\"\\([^\"]{1,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)",
+      "PowerShell(adb -s P2229F002298 shell monkey -p com.example.jetsnack -c android.intent.category.LAUNCHER 1; Start-Sleep -Seconds 2; adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_f3.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_f3.xml\" -Raw; $ms = [regex]::Matches\\($content, 'content-desc=\"\\([^\"]{1,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_now3.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_now3.xml\" -Raw; $ms = [regex]::Matches\\($content, 'content-desc=\"\\([^\"]{0,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_sc.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_sc.xml\" -Raw; Write-Host \"File size: $\\($content.Length\\)\"; $ms = [regex]::Matches\\($content, 'content-desc=\"\\([^\"]{1,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique | Select-Object -First 15)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_ui.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_ui.xml\" -Raw; $ms = [regex]::Matches\\($content, 'content-desc=\"\\([^\"]{1,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)",
+      "PowerShell(adb -s P2229F002298 shell uiautomator dump /sdcard/screen.xml; adb -s P2229F002298 pull /sdcard/screen.xml \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_cart2.xml\"; $content = Get-Content \"d:\\\\Walle-CF\\\\Appium_project\\\\screen_cart2.xml\" -Raw; $ms = [regex]::Matches\\($content, 'text=\"\\([A-Za-z][^\"]{2,}\\)\"'\\); $ms | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique)",
+      "Bash(dir /s /b)",
+      "PowerShell(Get-ChildItem -Path \"d:\\\\Walle-CF\\\\Appium_project\" -Recurse -Exclude \"node_modules\" | Where-Object { $_.FullName -notmatch \"node_modules\" } | Select-Object FullName)",
+      "Bash(npm run *)"
+    ],
+    "additionalDirectories": [
+      "d:\\Walle-CF\\Appium_project"
+    ]
+  },
+  "mcpServers": {
+    "appium-mcp": {
+      "disabled": false,
+      "timeout": 60000,
+      "type": "stdio",
+      "command": "appium-mcp",
+      "args": [],
+      "env": {
+        "ANDROID_HOME": "C:\\Users\\user\\AppData\\Local\\Android\\Sdk",
+        "CAPABILITIES_CONFIG": "d:\\Walle-CF\\Appium_project\\capabilities.json"
+      }
+    }
+  }
+}
